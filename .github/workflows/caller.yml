@@ -1,0 +1,12 @@
+name: B2 caller
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  trial:
+    permissions:
+      actions: read
+    # Installation sentinel. Replace the repository and the entire SHA after review.
+    uses: lloydsmart/b2-platform/.github/workflows/trial.yml@5dc631cf08f3d58c2bbdb47af09d9909b4f681f3
