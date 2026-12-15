@@ -9,4 +9,4 @@ jobs:
     permissions:
       actions: read
     # Installation sentinel. Replace the repository and the entire SHA after review.
-    uses: lloydsmart/b2-platform/.github/workflows/trial.yml@5dc631cf08f3d58c2bbdb47af09d9909b4f681f3
+    uses: lloydsmart/b2-platform/.github/workflows/trial.yml@2254b02594279c12464e83e2887b637a2562f600
